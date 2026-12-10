@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saira Hamid | E-Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background: #f8f3eb;
+            color: #49382e;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #49382e;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #dfc4a3;
+        }
+
+        .hero {
+            min-height: 430px;
+            padding: 100px 10%;
+            text-align: center;
+            background: #e9ddce;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            color: #49382e;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-bottom: 22px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #70513e;
+            color: white;
+            padding: 11px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 65px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 30px;
+            margin-bottom: 25px;
+            color: #70513e;
+        }
+
+        .about-text {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fffdf9;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #49382e15;
+        }
+
+        .card h3 {
+            color: #70513e;
+            margin-bottom: 10px;
+        }
+
+        .light {
+            background: #eee3d5;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e9ddce;
+            padding: 8px 16px;
+            margin: 6px;
+            border-radius: 20px;
+        }
+
+        footer {
+            background: #49382e;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+
+            nav {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Saira Hamid</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#interests">Interests</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Hello, I'm Saira Hamid</h1>
+    <p>Artificial Intelligence Student | Creative Learner | Aspiring Entrepreneur</p>
+    <a href="#about" class="btn">Explore My Portfolio</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about-text">
+        <p>
+            I am Saira Hamid, an Artificial Intelligence student
+            at the University of Engineering and Technology, Lahore.
+            I have a background in Pre-Medical and transitioned
+            towards Artificial Intelligence because of my curiosity
+            about technology and programming.
+        </p>
+        <p>
+            I am a creative, hardworking and curious learner who
+            enjoys exploring new ideas and developing new skills.
+            My goal is to become an entrepreneur by combining
+            creativity with technology.
+        </p>
+    </div>
+</section>
+
+<section id="education" class="light">
+    <h2>My Education</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Matriculation</h3>
+            <p>Science</p>
+            <p>1054 / 1100</p>
+            <p>95.82%</p>
+        </div>
+
+        <div class="card">
+            <h3>Intermediate</h3>
+            <p>FSc Pre-Medical</p>
+            <p>1100 / 1200</p>
+            <p>91.67%</p>
+        </div>
+
+        <div class="card">
+            <h3>Current Education</h3>
+            <p>BS Artificial Intelligence</p>
+            <p>University of Engineering and Technology, Lahore</p>
+            <p>2nd Semester</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>C Programming</h3>
+            <p>Basic Knowledge</p>
+        </div>
+        <div class="card">
+            <h3>C++ Programming</h3>
+            <p>Currently Learning OOP</p>
+        </div>
+        <div class="card">
+            <h3>HTML & CSS</h3>
+            <p>Basic Knowledge</p>
+        </div>
+        <div class="card">
+            <h3>Artificial Intelligence</h3>
+            <p>Academic Learning</p>
+        </div>
+    </div>
+</section>
+
+<section id="interests" class="light">
+    <h2>My Interests & Hobbies</h2>
+    <span class="tag">Crochet</span>
+    <span class="tag">Painting</span>
+    <span class="tag">Cooking</span>
+    <span class="tag">Fashion Designing</span>
+    <span class="tag">Programming</span>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="card">
+        <h3>Projects Coming Soon</h3>
+        <p>
+            I am currently developing my programming skills
+            and looking forward to building interesting projects
+            in the future.
+        </p>
+    </div>
+</section>
+
+<section id="achievements" class="light">
+    <h2>Academic Achievements</h2>
+    <div class="card">
+        <p>Matriculation: 95.82%</p>
+        <p>FSc Pre-Medical: 91.67%</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: hsaira360@gmail.com</p>
+    <p>Location: Lahore, Pakistan</p>
+</section>
+
+<footer>
+    <p>© 2026 Saira Hamid | Personal E-Portfolio</p>
+    <p>Designed with creativity and passion.</p>
+</footer>
+
+</body>
+</html>
