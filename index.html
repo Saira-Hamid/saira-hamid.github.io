@@ -1,10 +1,10 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saira Hamid | E-Portfolio</title>
+    <title>Saira Hamid | Personal Portfolio</title>
 
     <style>
         * {
@@ -24,7 +24,7 @@
         header {
             background: #49382e;
             color: white;
-            padding: 20px 8%;
+            padding: 20px 7%;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -35,10 +35,16 @@
             letter-spacing: 1px;
         }
 
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
         nav a {
             color: white;
             text-decoration: none;
-            margin: 8px;
+            margin: 7px;
             font-size: 14px;
         }
 
@@ -47,21 +53,25 @@
         }
 
         .hero {
-            min-height: 430px;
-            padding: 100px 10%;
+            min-height: 470px;
+            padding: 110px 10%;
             text-align: center;
             background: #e9ddce;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
         }
 
         .hero h1 {
             font-size: 48px;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
             color: #49382e;
         }
 
         .hero p {
             font-size: 19px;
-            margin-bottom: 22px;
+            margin-bottom: 25px;
         }
 
         .btn {
@@ -71,40 +81,55 @@
             padding: 11px 25px;
             border-radius: 25px;
             text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #49382e;
+            transform: translateY(-3px);
         }
 
         section {
-            padding: 65px 10%;
+            padding: 70px 10%;
             text-align: center;
         }
 
         section h2 {
-            font-size: 30px;
-            margin-bottom: 25px;
+            font-size: 32px;
+            margin-bottom: 30px;
             color: #70513e;
         }
 
         .about-text {
-            max-width: 750px;
+            max-width: 800px;
             margin: auto;
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
         }
 
         .cards {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
+            gap: 22px;
         }
 
         .card {
             background: #fffdf9;
-            padding: 25px;
-            border-radius: 12px;
+            padding: 28px;
+            border-radius: 14px;
             box-shadow: 0 3px 12px #49382e15;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
         }
 
         .card h3 {
             color: #70513e;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
         }
 
         .light {
@@ -114,16 +139,48 @@
         .tag {
             display: inline-block;
             background: #e9ddce;
-            padding: 8px 16px;
-            margin: 6px;
+            padding: 8px 17px;
+            margin: 7px;
             border-radius: 20px;
+        }
+
+        .business {
+            background: #e9ddce;
+        }
+
+        .business-content {
+            max-width: 750px;
+            margin: auto;
+            background: #fffdf9;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 3px 12px #49382e15;
+        }
+
+        .business-content h3 {
+            color: #70513e;
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .social-link {
+            display: inline-block;
+            margin: 12px 8px;
+            color: #70513e;
+            font-weight: bold;
+            text-decoration: none;
+            border-bottom: 1px solid #70513e;
+        }
+
+        .social-link:hover {
+            color: #49382e;
         }
 
         footer {
             background: #49382e;
             color: white;
             text-align: center;
-            padding: 25px;
+            padding: 28px;
         }
 
         @media(max-width: 600px) {
@@ -132,12 +189,28 @@
                 gap: 12px;
             }
 
+            .hero {
+                padding: 80px 7%;
+            }
+
             .hero h1 {
                 font-size: 35px;
             }
 
+            .hero p {
+                font-size: 16px;
+            }
+
             nav {
                 text-align: center;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
+
+            section h2 {
+                font-size: 27px;
             }
         }
     </style>
@@ -147,24 +220,34 @@
 
 <header>
     <h2>Saira Hamid</h2>
+
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#education">Education</a>
         <a href="#skills">Skills</a>
-        <a href="#interests">Interests</a>
+        <a href="#projects">Projects</a>
+        <a href="#labs">Lab Tasks</a>
+        <a href="#business">My Business</a>
         <a href="#contact">Contact</a>
     </nav>
 </header>
 
 <div class="hero" id="home">
     <h1>Hello, I'm Saira Hamid</h1>
-    <p>Artificial Intelligence Student | Creative Learner | Aspiring Entrepreneur</p>
+
+    <p>
+        Artificial Intelligence Student |
+        Creative Learner |
+        Aspiring Entrepreneur
+    </p>
+
     <a href="#about" class="btn">Explore My Portfolio</a>
 </div>
 
 <section id="about">
     <h2>About Me</h2>
+
     <div class="about-text">
         <p>
             I am Saira Hamid, an Artificial Intelligence student
@@ -173,17 +256,24 @@
             towards Artificial Intelligence because of my curiosity
             about technology and programming.
         </p>
+
         <p>
             I am a creative, hardworking and curious learner who
             enjoys exploring new ideas and developing new skills.
             My goal is to become an entrepreneur by combining
             creativity with technology.
         </p>
+
+        <p>
+            Along with my academic journey, I also have an interest
+            in creative work and handmade crochet products.
+        </p>
     </div>
 </section>
 
 <section id="education" class="light">
     <h2>My Education</h2>
+
     <div class="cards">
         <div class="card">
             <h3>Matriculation</h3>
@@ -210,19 +300,23 @@
 
 <section id="skills">
     <h2>Technical Skills</h2>
+
     <div class="cards">
         <div class="card">
             <h3>C Programming</h3>
             <p>Basic Knowledge</p>
         </div>
+
         <div class="card">
             <h3>C++ Programming</h3>
             <p>Currently Learning OOP</p>
         </div>
+
         <div class="card">
             <h3>HTML & CSS</h3>
             <p>Basic Knowledge</p>
         </div>
+
         <div class="card">
             <h3>Artificial Intelligence</h3>
             <p>Academic Learning</p>
@@ -230,38 +324,122 @@
     </div>
 </section>
 
+<section id="projects" class="light">
+    <h2>My Project</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Auction and Bidding System</h3>
+
+            <p>
+                An academic project developed using C++ and
+                Object-Oriented Programming concepts. It focuses
+                on an online auction system where users can
+                participate in bidding for items.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="labs">
+    <h2>Programming Lab Tasks</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>C Programming Labs</h3>
+
+            <p>
+                I perform programming lab tasks in C to strengthen
+                my understanding of programming fundamentals,
+                problem-solving and logical thinking.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>C++ and OOP Labs</h3>
+
+            <p>
+                I practice C++ programming lab tasks to develop
+                my understanding of classes, objects, inheritance,
+                polymorphism and other OOP concepts.
+            </p>
+        </div>
+    </div>
+</section>
+
 <section id="interests" class="light">
     <h2>My Interests & Hobbies</h2>
+
     <span class="tag">Crochet</span>
     <span class="tag">Painting</span>
     <span class="tag">Cooking</span>
     <span class="tag">Fashion Designing</span>
     <span class="tag">Programming</span>
+    <span class="tag">Artificial Intelligence</span>
 </section>
 
-<section id="projects">
-    <h2>My Projects</h2>
-    <div class="card">
-        <h3>Projects Coming Soon</h3>
+<section id="business" class="business">
+    <h2>My Creative Side</h2>
+
+    <div class="business-content">
+        <h3>Sui Dhaga</h3>
+
         <p>
-            I am currently developing my programming skills
-            and looking forward to building interesting projects
-            in the future.
+            Sui Dhaga is my small online crochet business where
+            creativity meets handmade craftsmanship. I enjoy
+            creating crochet products with care, creativity
+            and attention to detail.
         </p>
+
+        <p>
+            Through this small business, I explore my passion
+            for handmade art and aim to share my creative work
+            with others.
+        </p>
+
+        <a
+            href="https://www.instagram.com/sui_dhaga.a/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn">
+            Visit My Instagram Page
+        </a>
     </div>
 </section>
 
-<section id="achievements" class="light">
+<section id="achievements">
     <h2>Academic Achievements</h2>
+
     <div class="card">
         <p>Matriculation: 95.82%</p>
         <p>FSc Pre-Medical: 91.67%</p>
     </div>
 </section>
 
-<section id="contact">
-    <h2>Contact Me</h2>
-    <p>Email: hsaira360@gmail.com</p>
+<section id="contact" class="light">
+    <h2>Connect With Me</h2>
+
+    <p>
+        Thank you for visiting my portfolio.
+        Feel free to connect with me through my social platforms.
+    </p>
+
+    <a
+        href="https://www.instagram.com/sui_dhaga.a/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="social-link">
+        Instagram - Sui Dhaga
+    </a>
+
+    <a
+        href="https://github.com/Saira-Hamid"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="social-link">
+        GitHub Profile
+    </a>
+
     <p>Location: Lahore, Pakistan</p>
 </section>
 
@@ -272,3 +450,5 @@
 
 </body>
 </html>
+
+
